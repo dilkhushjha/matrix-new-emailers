@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Matrix Payment Receipt</title>
+    <style>
+        /* NOTE: Custom fonts like @font-face are not supported in most email clients. Using web-safe fonts is recommended. */
+        @font-face {
+            font-family: 'Chopin';
+            src: url('./chopin/Chopin-Trial-Medium-BF65b1d69162573.otf') format('truetype');
+
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: 'Chopin-Bold';
+            src: url('./chopin/Chopin-Trial-Bold-BF65b1d691a55be.otf') format('truetype');
+
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Chopin', 'Times New Roman';
+            line-height: 1.4;
+            margin: 0;
+            padding: 0;
+            letter-spacing: 1%;
+        }
+
+        table {
+            border-spacing: 0;
+        }
+
+        td {
+            padding: 0;
+        }
+
+        img {
+            border: 0;
+        }
+
+        .wrapper {
+            width: 100%;
+            table-layout: fixed;
+            background-color: #f4f4f4;
+            padding-bottom: 60px;
+        }
+
+        .main {
+            background-color: #ffffff;
+            margin: 0 auto;
+            width: 100%;
+            max-width: 595px;
+            /* --- CHANGE: Max-width set to 595px as requested --- */
+            border-spacing: 0;
+            color: #333333;
+            border: 1px solid #e0e0e0;
+        }
+
+        .content {
+            padding: 25px 30px;
+        }
+
+        .details-table {
+            width: 100%;
+            /* margin-bottom: 20px; */
+            border: 1px solid #EDEFF2;
+            border-radius: 24px;
+            /* Note: border-radius has limited support in email clients */
+            padding: 8px 16px;
+        }
+
+        .details-table td {
+            padding: 16px 10px;
+            font-size: 14px;
+        }
+
+        .details-table .label {
+            font-weight: bold;
+            width: 35%;
+        }
+
+        .signature-section {
+            padding: 0 30px 30px;
+        }
+
+        .footer {
+            background-color: #343a40;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <center class="wrapper">
+        <table class="main" width="100%">
+
+            <tr>
+                <td>
+                    <img src="/images/payment_receipt_failed.png" alt="Payment Receipt"
+                        style="width: 100%; max-width: 595px; height: auto; display: block; padding: 30px 30px 0 30px;">
+                </td>
+            </tr>
+
+            <tr>
+                <td class="content">
+
+                    <table class="details-table" style="margin-bottom: 20px; font-weight: bold;">
+                        <tr>
+                            <td style="border-bottom: 1px solid #EDEFF2;font-weight: bold;">Date of Payment</td>
+                            <td align="right"
+                                style="border-bottom: 1px solid #EDEFF2; width: auto; color: #718298; font-weight:bold;">
+                                01 May 2025</td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom: 1px solid #EDEFF2;">Registration Number</td>
+                            <td align="right"
+                                style="border-bottom: 1px solid #EDEFF2; color: #718298; font-weight:bold;">1007438</td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom: 1px solid #EDEFF2;">Received From</td>
+                            <td align="right"
+                                style="border-bottom: 1px solid #EDEFF2; color: #718298; font-weight:bold;">Mr Rajan
+                                Kumar</td>
+                        </tr>
+                        <tr>
+                            <td>Payment Method</td>
+                            <td align="right" style="color: #718298; font-weight:bold;">Online</td>
+                        </tr>
+                    </table>
+
+                    <table class="details-table" style="margin-bottom: 20px; font-weight: bold;">
+                        <tr>
+                            <td style="border-bottom: 1px solid #EDEFF2;">Amount Received</td>
+                            <td align="right"
+                                style="border-bottom: 1px solid #EDEFF2; width: auto; color: #718298; font-weight:bold;">
+                                INR XXXXX</td>
+                        </tr>
+                        <tr>
+                            <td>Payment Status</td>
+                            <td align="right" style="color: #E93535; font-weight: bold;">Failed</td>
+                        </tr>
+                    </table>
+
+                    <table class="details-table" style="font-weight: bold;">
+                        <tr>
+                            <td style="border-bottom: 1px solid #EDEFF2;">For</td>
+                            <td align="right"
+                                style="border-bottom: 1px solid #EDEFF2; width: auto; color: #718298; font-weight:bold;">
+                                Online direct Admission</td>
+                        </tr>
+                        <tr>
+                            <td>Course</td>
+                            <td align="right" style="color: #718298; font-weight:bold;">NEET - Impulse 2 Years Program
+                            </td>
+                        </tr>
+                    </table>
+
+                </td>
+            </tr>
+
+            <tr>
+                <td class="signature-section">
+                    <table width="100%">
+                        <tr>
+                            <td align="left" width="50%" valign="bottom">
+                                <img alt="Official Seal" src="images/stamp.png"
+                                    style="height: 70px; width: 90px; border: 0;">
+                                <p style="margin-top: 5px; margin-bottom: 0; font-weight: bold; font-size: 14px;">
+                                    Authorised Seal/Signature
+                                </p>
+                            </td>
+                            <td align="right" width="50%" valign="bottom" style="font-size: 8px!important;">
+                                <table border="0" cellspacing="0" cellpadding="0" style="vertical-align: middle;">
+                                    <tr style=" color: #718298; vertical-align: middle;">
+                                        <td valign="top" style="padding-right: 8px; padding-bottom: 8px;"><img
+                                                src="/images/Location.png" width="12" alt="loc">
+                                        </td>
+                                        <td valign="top" style="padding-bottom: 8px;">Matrix Academy, Opposite Ganpati
+                                            Plaza, <br> Piprali Road, Sikar, Rajasthan <br> 332001</td>
+                                    </tr>
+                                    <tr style=" color: #718298;">
+                                        <td valign="top" style="padding-bottom: 8px;"><img src="/images/web.png"
+                                                style="height: 10px; width: 10px;" width="12" alt="web"></td>
+                                        <td valign="top" style="padding-bottom: 8px;">Website - <a
+                                                href="http://www.matrixedu.in"
+                                                style="color: #718298; text-decoration:none;">www.matrixedu.in</a></td>
+                                    </tr>
+                                    <tr style=" color: #718298;">
+                                        <td valign="top" style=" padding-bottom: 8px;"><img src="/images/call.png"
+                                                width="12" alt="tel" style="height: 10px; width: 10px;"></td>
+                                        <td valign="top" style="padding-bottom: 8px;">Contact No - <strong>JEE</strong>
+                                            01572-244911 <br>
+                                            <strong>NEET</strong> 01572-242911
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </center>
+</body>
+
+</html>
